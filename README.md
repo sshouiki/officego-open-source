@@ -2,6 +2,14 @@
 
 This repository distributes library sources, upstream license notices, build recipes and permitted application object files for OfficeGo Pro. The proprietary application source and signing credentials remain private.
 
+## OfficeGo Pro 1.0.2 (65)
+
+[Download the library sources and relinking materials](https://github.com/sshouiki/officego-open-source/releases/tag/officego-1.0.2-65).
+
+Verify `OfficeGo-1.0.2-65-library-sources-and-relink.zip` with SHA-256 `12c13ecf0a5297a5ffb1b88623855cc8e2a4095e9893fb99fa16c4e801fe2b03`. The matching signed IPA has SHA-256 `25588632c19c1a9bc9eb1d8581c4e6d227d3cfbd9bab5e87d460480e331d92c2`.
+
+The ZIP includes library sources, license notices, 203 application objects and three adapters. Start with `README.txt`, `INSTALLATION.txt` and `RECIPIENT-TERMS.txt`. The tests linked modified CMobi and CCHM libraries against both the build inputs and the exact recipient objects. A full installation signed by a recipient and a complete independent reproduction of the build remain untested.
+
 ## OfficeGo Pro 1.0 (63)
 
 [Download the release materials](https://github.com/sshouiki/officego-open-source/releases/tag/officego-1.0-63).
